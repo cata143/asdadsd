@@ -1,0 +1,44 @@
+# Build results
+build/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.idb
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.db
+*.opendb
+*.VC.db
+
+# Visual Studio cache
+.vs/
+.vscode/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build folders
+bin/
+obj/
+x64/
+x86/
+[Dd]ebug/
+[Rr]elease/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Keep important files
+!thirdparty/onnxruntime/lib/*.lib
+!thirdparty/onnxruntime/lib/*.dll
